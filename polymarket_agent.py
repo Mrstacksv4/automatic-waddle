@@ -21,7 +21,7 @@ LLM_MODEL    = os.environ.get("LLM_MODEL", "gemini-flash-latest")
 # Optional Groq fallback — only activates if GROQ_API_KEY is set.
 GROQ_API_KEY  = os.environ.get("GROQ_API_KEY", "")
 GROQ_BASE_URL = "https://api.groq.com/openai/v1"
-GROQ_MODEL    = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
+GROQ_MODEL    = os.environ.get("GROQ_MODEL", "llama-3.1-70b-versatile")
 
 TAVILY_API_KEY = os.environ.get("TAVILY_API_KEY")
 
@@ -36,7 +36,6 @@ STATE_FILE            = "alerted_markets.json"
 MAX_MARKETS_PER_RUN   = 3
 SLEEP_BETWEEN_MARKETS = 4.0
 
-BINANCE_URL  = "https://api.binance.com/api/v3/ticker/price"
 GAMMA_URL    = "https://gamma-api.polymarket.com/markets"
 TAVILY_URL   = "https://api.tavily.com/search"
 TELEGRAM_URL = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
@@ -150,11 +149,11 @@ def should_analyze_or_alert(slug: str, current_yes_price: float, history: dict) 
 # ---------- DATA FETCHERS ----------
 def get_live_crypto_prices() -> dict:
     prices = {}
-    for symbol in ["BTCUSDT", "ETHUSDT", "SOLUSDT"]:
-        data = safe_get_json(BINANCE_URL, params={"symbol": symbol}, timeout=5)
-        if data and "price" in data:
+    for symbol in ["BTC", "ETH", "SOL"]:
+        data = safe_get_json(f"https://api.coinbase.com/v2/prices/{symbol}-USD/spot", timeout=5)
+        if data and "data" in data and "amount" in data["data"]:
             try:
-                prices[symbol] = float(data["price"])
+                prices[f"{symbol}USDT"] = float(data["data"]["amount"])
             except (TypeError, ValueError):
                 pass
     return prices
@@ -427,7 +426,7 @@ EXACT RESOLUTION RULES: {market['rules']}
 DEADLINE (UTC): {market['end_date']}
 CURRENT POLYMARKET ODDS: YES = ${market['yes_price']:.2f} ({market['yes_price']*100:.1f}%) | NO = ${market['no_price']:.2f} ({market['no_price']*100:.1f}%)
 
-LIVE CRYPTO SPOT PRICES (BINANCE): {json.dumps(crypto_prices)}
+LIVE CRYPTO SPOT PRICES: {json.dumps(crypto_prices)}
 
 RECENT VERIFIED WEB NEWS:
 {news_context}
