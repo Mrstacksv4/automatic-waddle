@@ -4,5 +4,11 @@
     "edge_percent": 17.5,
     "last_yes_price": 0.205,
     "verdict": "BUY YES"
+  },
+  "will-bitcoin-dip-to-60k-on-december-1-2026": {
+    "alerted_at": "2026-12-01T22:00:31.807071+00:00",
+    "edge_percent": 16.0,
+    "last_yes_price": 0.6,
+    "verdict": "BUY YES"
   }
 }
