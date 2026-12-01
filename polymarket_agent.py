@@ -21,7 +21,7 @@ LLM_MODEL    = os.environ.get("LLM_MODEL", "gemini-flash-latest")
 # Optional Groq fallback — only activates if GROQ_API_KEY is set.
 GROQ_API_KEY  = os.environ.get("GROQ_API_KEY", "")
 GROQ_BASE_URL = "https://api.groq.com/openai/v1"
-GROQ_MODEL    = os.environ.get("GROQ_MODEL", "llama-3.1-70b-versatile")
+GROQ_MODEL    = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
 
 TAVILY_API_KEY = os.environ.get("TAVILY_API_KEY")
 
