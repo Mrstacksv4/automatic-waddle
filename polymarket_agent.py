@@ -129,7 +129,13 @@ def persist_state_to_git() -> None:
             capture_output=True, text=True,
         )
         if c.returncode == 0:
-            subprocess.run(["git", "push"], check=False, timeout=60)
+            # First try to push
+            push = subprocess.run(["git", "push"], capture_output=True, text=True, timeout=60)
+            if push.returncode != 0:
+                # If rejected, pull latest and try again
+                print("[STATE] Push rejected, pulling remote changes...")
+                subprocess.run(["git", "pull", "--rebase"], check=False, timeout=60)
+                subprocess.run(["git", "push"], check=False, timeout=60)
         else:
             print("[STATE] no changes to commit.")
     except Exception as e:
