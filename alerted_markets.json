@@ -1,1 +1,8 @@
-{}
+{
+  "will-bitcoin-dip-to-56k-november-30-december-6-2026": {
+    "alerted_at": "2026-12-01T21:00:04.516444+00:00",
+    "edge_percent": 17.5,
+    "last_yes_price": 0.205,
+    "verdict": "BUY YES"
+  }
+}
