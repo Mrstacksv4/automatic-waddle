@@ -47,10 +47,9 @@ MAX_DAYS_TO_RESOLVE   = 7
 PRICE_SHIFT_THRESHOLD = 0.08
 STATE_FILE            = "alerted_markets.json"
 TRADE_LOG_FILE        = "trade_history.csv"
-MAX_MARKETS_PER_RUN   = 3
+MAX_MARKETS_PER_RUN   = 5  # Increased from 3 to cover more categories
 SLEEP_BETWEEN_MARKETS = 4.0
 
-BINANCE_URL  = "https://api.coinbase.com/v2/prices" # Kept variable name to avoid full refactor
 GAMMA_URL    = "https://gamma-api.polymarket.com/markets"
 TAVILY_URL   = "https://api.tavily.com/search"
 TELEGRAM_URL = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
@@ -65,7 +64,7 @@ def _build_session() -> requests.Session:
     s = requests.Session()
     s.mount("http://", adapter)
     s.mount("https://", adapter)
-    s.headers.update({"User-Agent": "polymarket-agent/3.0"})
+    s.headers.update({"User-Agent": "polymarket-agent/3.1"})
     return s
 
 session = _build_session()
@@ -104,7 +103,6 @@ def save_alert_history(history: dict) -> None:
     except: pass
 
 def log_trade_to_csv(market: dict, analysis: dict, bet_size: float):
-    """Phase 1: Paper Trading Log"""
     file_exists = os.path.isfile(TRADE_LOG_FILE)
     try:
         with open(TRADE_LOG_FILE, "a", newline="", encoding="utf-8") as f:
@@ -164,7 +162,16 @@ def _parse_outcome_prices(raw):
     return []
 
 def filter_target_markets(markets: list, history: dict) -> list:
-    KEYWORDS = ["bitcoin", "btc", "ethereum", "eth", "solana", "sol", "xrp", "etf", "binance", "crypto", "sec", "fed", "trump", "election", "tariff", "rate", "openai", "ai"]
+    # Expanded to cover all requested categories
+    KEYWORDS = [
+        "breaking", "news", "politics", "sports", "crypto", "tech", "esports", "iran",
+        "finance", "geopolitics", "elections", "culture", "economy", "weather", "art", "compute",
+        "bitcoin", "btc", "ethereum", "eth", "solana", "sol", "xrp", "etf", "binance",
+        "sec", "fed", "trump", "tariff", "rate", "harris", "biden",
+        "nba", "nfl", "mlb", "nhl", "mls", "ufc", "f1", "league", "cup", "match", "vs",
+        "openai", "ai", "apple", "google", "meta", "tesla",
+        "rain", "snow", "temperature", "heat", "storm", "movie", "album", "grammy", "oscar"
+    ]
     KW_PATTERN = re.compile(r"\b(" + "|".join(re.escape(k) + r"s?" for k in KEYWORDS) + r")\b", re.I)
     
     filtered = []
@@ -178,6 +185,7 @@ def filter_target_markets(markets: list, history: dict) -> list:
             cond_id = m.get("conditionId", "") or ""
             end_date_str = m.get("endDate")
 
+            # Check if any category matches
             if not slug or not KW_PATTERN.search(q + " " + desc): continue
             if not end_date_str: continue
 
@@ -239,20 +247,13 @@ def search_live_news(query: str) -> str:
 
 # ---------- KELLY CRITERION ----------
 def calculate_kelly_bet(true_prob_pct: float, market_price: float) -> float:
-    """Phase 4: Kelly Criterion Math"""
     p = true_prob_pct / 100.0
     q = 1.0 - p
     c = market_price
-    
-    if p <= c: return 0.0 # No edge, don't bet
-    
-    b = (1.0 - c) / c # Payout odds
+    if p <= c: return 0.0
+    b = (1.0 - c) / c
     f_star = (p * b - q) / b
-    
-    # Apply fractional Kelly for safety
     bet_size = BANKROLL_USD * (f_star * KELLY_FRACTION)
-    
-    # Cap at MAX_BET_PERCENT
     max_stake = BANKROLL_USD * MAX_BET_PERCENT
     return round(min(bet_size, max_stake), 2)
 
@@ -264,13 +265,17 @@ MARKET: {market['question']}
 RULES: {market['rules']}
 DEADLINE: {market['end_date']}
 ODDS: YES = ${market['yes_price']:.2f} | NO = ${market['no_price']:.2f}
+
 LIVE CRYPTO PRICES: {json.dumps(crypto_prices)}
 NEWS: {news}
 WHALE ACTIVITY: {whale}
 
 INSTRUCTIONS:
-1. If the market is a crypto price target, compare the LIVE CRYPTO PRICES to the target. (Phase 3: Arbitrage)
-2. Estimate TRUE probability (0-100%).
+1. Determine the category of this market (Crypto, Sports, Politics, Weather, etc.).
+2. Based on the category, use the provided news and live prices to estimate the TRUE probability of YES.
+   - If Crypto: compare live Coinbase prices to the target.
+   - If Sports: look for injury/lineup news in the search results.
+   - If Politics/Geopolitics: assess the latest polling or legislative news.
 3. Calculate edge: (True Prob - Market Price).
 4. Only recommend BUY if edge >= 12%. Otherwise output SKIP.
 
@@ -283,7 +288,6 @@ Respond ONLY in valid JSON:
   "reasons": ["Bullet 1", "Bullet 2"]
 }}
 """
-    # Gemini Pass
     gemini_models = [LLM_MODEL, "gemini-3.8-flash", "gemini-3.5-flash", "gemini-flash-lite-latest"]
     gemini_exhausted = False
     for model in gemini_models:
@@ -295,7 +299,6 @@ Respond ONLY in valid JSON:
             if "429" in str(e): gemini_exhausted = True; break
             continue
 
-    # Groq Pass
     if groq_client:
         try:
             print(f"[LLM] trying Groq fallback ({GROQ_MODEL})...")
@@ -309,7 +312,6 @@ Respond ONLY in valid JSON:
 
 # ---------- EXECUTION ----------
 def execute_trade(market: dict, analysis: dict, bet_size: float) -> bool:
-    """Phase 2: Polymarket CLOB Execution"""
     if DRY_RUN:
         print(f"  ↳ [DRY RUN] Would buy {analysis['verdict']} for ${bet_size}")
         return True
@@ -319,15 +321,12 @@ def execute_trade(market: dict, analysis: dict, bet_size: float) -> bool:
         return False
 
     try:
-        # Initialize Client
         clob = ClobClient("https://clob.polymarket.com", key=POLYMARKET_PRIVATE_KEY, chain_id=137)
         clob.set_api_creds(clob.create_or_derive_api_creds())
         
-        # Calculate shares (Shares = Bet Size / Price)
         price = analysis["suggested_limit_price"] if analysis["suggested_limit_price"] > 0 else market["yes_price"]
         shares = round(bet_size / price, 2)
         
-        # Place Order
         order_args = OrderArgs(price=price, size=shares, side=BUY, token_id=market["token_id_yes"])
         signed_order = clob.create_order(order_args)
         resp = clob.post_order(signed_order, OrderType.GTC)
@@ -371,11 +370,9 @@ def run_agent():
         
         print(f"→ {m['question'][:45]}... | {analysis['verdict']} (edge {analysis['edge_percent']}%)")
 
-        # Filter constraints
         if analysis["verdict"] not in ("BUY YES", "BUY NO"): continue
         if analysis["edge_percent"] < MIN_EDGE_PERCENT: continue
         
-        # Calculate Kelly Bet
         entry_price = m["yes_price"] if "YES" in analysis["verdict"] else m["no_price"]
         kelly_bet = calculate_kelly_bet(analysis["true_yes_prob"], entry_price)
         
@@ -383,7 +380,6 @@ def run_agent():
             print("  ↳ Kelly bet size too small (<$1). Skipping.")
             continue
 
-        # Log & Execute
         log_trade_to_csv(m, analysis, kelly_bet)
         if execute_trade(m, analysis, kelly_bet):
             send_telegram(m, analysis, kelly_bet)
