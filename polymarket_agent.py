@@ -240,8 +240,12 @@ def fetch_whale_activity(condition_id: str) -> str:
         lines.append(f"- {w[:6]}... | ${d['vol']:.0f} vol | {dir}")
     return "\n".join(lines) if lines else "No top wallets identified."
 
-def search_live_news(query: str) -> str:
-    data = safe_post_json(TAVILY_URL, json={"api_key": TAVILY_API_KEY, "query": query, "max_results": 4, "include_answer": True})
+def search_live_news(query: str, is_sports: bool = False) -> str:
+    search_query = query
+    if is_sports:
+        search_query = f"{query} betting odds moneyline prediction"
+        
+    data = safe_post_json(TAVILY_URL, json={"api_key": TAVILY_API_KEY, "query": search_query, "max_results": 4, "include_answer": True})
     if not data: return "Search unavailable."
     return "\n".join([f"- {r['title']}: {r['content'][:250]}" for r in data.get("results", [])])
 
@@ -364,7 +368,12 @@ def run_agent():
     targets = filter_target_markets(markets, history)
 
     for m in targets:
-        news = search_live_news(m["question"])
+        # 1. Detect if this is a sports/esports matchup
+        is_sports = bool(re.search(r"\bvs\.?\b", m["question"], re.I))
+        
+        # 2. Pass the boolean to the search function
+        news = search_live_news(m["question"], is_sports=is_sports)
+        
         whale = fetch_whale_activity(m["condition_id"])
         analysis = analyze_market(m, crypto_prices, news, whale)
         
