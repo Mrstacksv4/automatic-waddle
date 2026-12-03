@@ -379,17 +379,20 @@ def run_agent():
         
         print(f"→ {m['question'][:45]}... | {analysis['verdict']} (edge {analysis['edge_percent']}%)")
 
-        if analysis["verdict"] not in ("BUY YES", "BUY NO"): continue
-        if analysis["edge_percent"] < MIN_EDGE_PERCENT: continue
-        
+                # Calculate what the bet WOULD be
         entry_price = m["yes_price"] if "YES" in analysis["verdict"] else m["no_price"]
         kelly_bet = calculate_kelly_bet(analysis["true_yes_prob"], entry_price)
         
+        # Log EVERYTHING to the CSV so you can see the bot is working
+        log_trade_to_csv(m, analysis, kelly_bet)
+
+        # Only execute if it passes filters
+        if analysis["verdict"] not in ("BUY YES", "BUY NO"): continue
+        if analysis["edge_percent"] < MIN_EDGE_PERCENT: continue
         if kelly_bet < 1.0: 
             print("  ↳ Kelly bet size too small (<$1). Skipping.")
             continue
 
-        log_trade_to_csv(m, analysis, kelly_bet)
         if execute_trade(m, analysis, kelly_bet):
             send_telegram(m, analysis, kelly_bet)
             history[m["slug"]] = {"last_yes_price": m["yes_price"], "verdict": analysis["verdict"]}
