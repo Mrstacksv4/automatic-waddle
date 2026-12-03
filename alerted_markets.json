@@ -14,5 +14,9 @@
   "cs2-vit-g2-2026-12-01": {
     "last_yes_price": 0.855,
     "verdict": "BUY NO"
+  },
+  "cs2-aur1-nip-2026-12-03-game1": {
+    "last_yes_price": 0.275,
+    "verdict": "BUY YES"
   }
 }
