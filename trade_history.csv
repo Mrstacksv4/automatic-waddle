@@ -5,3 +5,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-03T14:26:56.142273+00:00,Dota 2: OG vs DO KONCA (BO3) - DreamLeague Group Stage,SKIP,0.655,50.0,0.0,0.0,True
 2026-12-03T14:26:59.518591+00:00,"Will the price of Bitcoin be above $52,000 on December 3?",SKIP,0.299,50.0,0.0,7.0,True
 2026-12-03T14:27:06.895831+00:00,"Will the price of Bitcoin be above $54,000 on December 3?",SKIP,0.7355,50.0,0.0,0.0,True
+2026-12-04T00:13:30.737140+00:00,"Will Bitcoin dip to $50,000 November 30-December 6?",SKIP,0.5105,45,-4.0,0.0,True
+2026-12-04T00:14:06.450256+00:00,"Will Bitcoin dip to $48,000 November 30-December 6?",SKIP,0.703,50.0,0.0,0.0,True
+2026-12-04T00:14:43.618391+00:00,"UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",SKIP,0.585,50.0,0.0,0.0,True
+2026-12-04T00:15:22.427601+00:00,Spread: Trail Blazers (-10.5),SKIP,0.495,50.0,0.0,0.5,True
+2026-12-04T00:15:58.374138+00:00,"Will Bitcoin dip to $46,000 November 30-December 6?",SKIP,0.828,50.0,0.0,0.0,True
