@@ -18,5 +18,9 @@
   "cs2-aur1-nip-2026-12-03-game1": {
     "last_yes_price": 0.275,
     "verdict": "BUY YES"
+  },
+  "cs2-aur1-fal2-2026-12-05-game2": {
+    "last_yes_price": 0.175,
+    "verdict": "BUY YES"
   }
 }

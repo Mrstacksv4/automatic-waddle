@@ -35,3 +35,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-05T12:48:17.189494+00:00,Dota 2: OG vs Aurora - Game 2 Winner,SKIP,0.855,14,0.0,0.0,True
 2026-12-05T12:48:33.909325+00:00,Counter-Strike: Aurora Gaming vs Team Falcons - Map 2 Winner,SKIP,0.825,20,3.0,0.0,True
 2026-12-05T12:48:40.872697+00:00,"UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",SKIP,0.575,39.0,-3.0,0.0,True
+2026-12-05T13:23:33.647287+00:00,Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3,BUY NO,0.455,38,16.0,0.0,True
+2026-12-05T13:25:08.556717+00:00,Counter-Strike: G2 vs Spirit (BO3) - PGL Major Singapore Stage 3,SKIP,0.465,50.0,0.0,3.27,True
+2026-12-05T13:28:57.513930+00:00,Counter-Strike: Aurora Gaming vs Team Falcons - Map 2 Winner,BUY YES,0.175,35,18.0,7.0,True
+2026-12-05T13:29:08.681586+00:00,"UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",SKIP,0.575,50.0,0.0,0.0,True
+2026-12-05T13:29:13.819948+00:00,"Will Bitcoin dip to $40,000 November 30-December 6?",SKIP,0.2485,50.0,0.0,7.0,True
