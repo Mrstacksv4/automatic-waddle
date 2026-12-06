@@ -60,3 +60,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-06T13:05:17.458515+00:00,Counter-Strike: MOUZ vs Spirit - Map 1 Winner,BUY YES,0.705,100,30.0,7.0,True
 2026-12-06T13:07:25.046968+00:00,Dota 2: Natus Vincere vs Xtreme Gaming - Game 2 Winner,BUY NO,0.24,61,15.0,7.0,True
 2026-12-06T13:07:34.897759+00:00,Dota 2: PlayTime vs Team Nemesis - Game 2 Winner,SKIP,0.135,50.0,0.0,7.0,True
+2026-12-06T22:41:27.235599+00:00,Lakers vs. Thunder,SKIP,0.515,50.0,0.0,0.0,True
+2026-12-06T22:41:32.403989+00:00,Senators vs. Canadiens,SKIP,0.535,50.0,0.0,0.0,True
+2026-12-06T22:41:42.834926+00:00,Counter-Strike: paiN vs Turma do Pagode (BO3) - ESL Challenger League South America Cup #4 Playoffs,SKIP,0.195,50.0,0.0,7.0,True
+2026-12-06T22:42:26.560090+00:00,Clippers vs. Timberwolves,SKIP,0.695,50.0,0.0,0.0,True
+2026-12-06T22:42:33.000202+00:00,Valorant: YFP Gaming vs Shopify Rebellion Black (BO5) - VCT Americas Kickoff: North America Qualifier Playoffs,SKIP,0.685,50.0,0.0,0.0,True
