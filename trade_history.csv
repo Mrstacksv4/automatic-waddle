@@ -55,3 +55,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-06T01:33:08.626917+00:00,Grizzlies vs. Trail Blazers,SKIP,0.605,37,-3.0,0.0,True
 2026-12-06T01:33:29.762289+00:00,Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singapore Stage 3,SKIP,0.355,68,3.0,7.0,True
 2026-12-06T01:33:35.262116+00:00,Temuco: Carlos Maria Zarate vs Nicolas Kicker,SKIP,0.835,50.0,0.0,0.0,True
+2026-12-06T12:58:18.034127+00:00,Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3,SKIP,0.365,60,-4.0,7.0,True
+2026-12-06T13:01:28.839000+00:00,Will Real Madrid CF win on 2026-12-06?,SKIP,0.345,56,-10.0,7.0,True
+2026-12-06T13:05:17.458515+00:00,Counter-Strike: MOUZ vs Spirit - Map 1 Winner,BUY YES,0.705,100,30.0,7.0,True
+2026-12-06T13:07:25.046968+00:00,Dota 2: Natus Vincere vs Xtreme Gaming - Game 2 Winner,BUY NO,0.24,61,15.0,7.0,True
+2026-12-06T13:07:34.897759+00:00,Dota 2: PlayTime vs Team Nemesis - Game 2 Winner,SKIP,0.135,50.0,0.0,7.0,True

@@ -22,5 +22,13 @@
   "cs2-aur1-fal2-2026-12-05-game2": {
     "last_yes_price": 0.175,
     "verdict": "BUY YES"
+  },
+  "cs2-mouz-ts7-2026-12-06-game1": {
+    "last_yes_price": 0.705,
+    "verdict": "BUY YES"
+  },
+  "dota2-navi-xtreme-2026-12-06-game2": {
+    "last_yes_price": 0.76,
+    "verdict": "BUY NO"
   }
 }
