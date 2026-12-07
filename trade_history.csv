@@ -70,3 +70,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-07T06:51:14.039034+00:00,"Will the price of Bitcoin be above $48,000 on December 7?",SKIP,0.378,50.0,0.0,7.0,True
 2026-12-07T06:51:18.826243+00:00,Exact Score: Any Other Score?,SKIP,0.795,50.0,0.0,0.0,True
 2026-12-07T06:51:23.844724+00:00,Spread: Seahawks (-6.5),SKIP,0.495,50.0,0.0,0.5,True
+2026-12-07T21:33:29.496601+00:00,Cowboys vs. Seahawks,SKIP,0.695,27.0,4.0,0.0,True
+2026-12-07T21:38:00.382595+00:00,Heat vs. Pacers,SKIP,0.545,48,2.0,0.0,True
+2026-12-07T21:40:11.244696+00:00,Warriors vs. Pelicans,SKIP,0.415,50.0,0.0,7.0,True
+2026-12-07T21:40:46.315610+00:00,Spread: Warriors (-3.5),SKIP,0.525,50.0,0.0,0.0,True
+2026-12-07T21:41:22.383462+00:00,Counter-Strike: Turma do Pagode vs BARCA (BO3) - ESL Challenger League South America Cup #4 Playoffs,SKIP,0.635,50.0,0.0,0.0,True
