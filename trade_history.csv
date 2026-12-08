@@ -75,3 +75,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-07T21:40:11.244696+00:00,Warriors vs. Pelicans,SKIP,0.415,50.0,0.0,7.0,True
 2026-12-07T21:40:46.315610+00:00,Spread: Warriors (-3.5),SKIP,0.525,50.0,0.0,0.0,True
 2026-12-07T21:41:22.383462+00:00,Counter-Strike: Turma do Pagode vs BARCA (BO3) - ESL Challenger League South America Cup #4 Playoffs,SKIP,0.635,50.0,0.0,0.0,True
+2026-12-08T10:14:53.775987+00:00,Will Paris Saint-Germain FC win on 2026-12-08?,SKIP,0.525,48.0,1.0,0.0,True
+2026-12-08T10:17:24.799779+00:00,Government shutdown by December 12?,SKIP,0.705,22,8.0,0.0,True
+2026-12-08T10:19:36.105263+00:00,Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs,SKIP,0.425,50.0,0.0,6.52,True
+2026-12-08T10:19:41.243606+00:00,Will Manchester City FC win on 2026-12-08?,SKIP,0.705,50.0,0.0,0.0,True
+2026-12-08T10:19:47.643256+00:00,Will FC Barcelona win on 2026-12-08?,SKIP,0.525,50.0,0.0,0.0,True
