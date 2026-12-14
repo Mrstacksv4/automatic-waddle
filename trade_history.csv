@@ -120,3 +120,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-13T12:10:49.651395+00:00,"Iran full airspace closure by December 15, 2026?",BUY NO,0.623,5,33.0,0.0,True
 2026-12-13T12:11:09.926812+00:00,Kk Cacak 94 vs. OKK Beograd,SKIP,0.495,52,1.0,2.48,True
 2026-12-13T12:11:36.645014+00:00,Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs,SKIP,0.665,35,1.0,0.0,True
+2026-12-14T06:10:01.576354+00:00,Kk Cacak 94 vs. OKK Beograd,SKIP,0.495,53.0,2.0,3.47,True
+2026-12-14T06:10:54.052695+00:00,"Iran full airspace closure by December 15, 2026?",BUY YES,0.277,45,17.0,7.0,True
+2026-12-14T06:11:17.397810+00:00,Spread: Jaguars (-6.5),SKIP,0.515,50,2.0,0.0,True
+2026-12-14T06:11:40.021539+00:00,"US x Iran effective ceasefire continues through December 15, 2026?",SKIP,0.235,78,1.0,7.0,True
+2026-12-14T06:11:50.219428+00:00,M15 Singapore: Yuichiro Inui vs Ryo Minakata,SKIP,0.19,82,1.0,7.0,True
