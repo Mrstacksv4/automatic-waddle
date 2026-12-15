@@ -125,3 +125,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-14T06:11:17.397810+00:00,Spread: Jaguars (-6.5),SKIP,0.515,50,2.0,0.0,True
 2026-12-14T06:11:40.021539+00:00,"US x Iran effective ceasefire continues through December 15, 2026?",SKIP,0.235,78,1.0,7.0,True
 2026-12-14T06:11:50.219428+00:00,M15 Singapore: Yuichiro Inui vs Ryo Minakata,SKIP,0.19,82,1.0,7.0,True
+2026-12-15T04:38:47.997127+00:00,W15 Hua Hin: Yatawee Chimcham vs Darja Suvirdjonkova,SKIP,0.665,35,1.0,0.0,True
+2026-12-15T04:42:05.015951+00:00,Nonthaburi 4: Yaroslav Demin vs Naoya Honda,SKIP,0.395,60,0.0,7.0,True
+2026-12-15T04:45:23.189863+00:00,M25 Lima: Stefano Chappuis vs Mariano David Cassan,SKIP,0.57,43,0.0,0.0,True
+2026-12-15T04:47:07.834499+00:00,Will FC Barcelona win on 2026-12-15?,SKIP,0.125,50.0,0.0,7.0,True
+2026-12-15T04:47:54.341482+00:00,"Will Bitcoin dip to $38,000 December 14-20?",SKIP,0.865,10,4.0,0.0,True
