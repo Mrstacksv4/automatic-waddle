@@ -135,3 +135,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-16T03:35:00.709253+00:00,Will Northampton Town FC vs. Exeter City FC end in a draw?,SKIP,0.705,28,-1.0,0.0,True
 2026-12-16T03:35:15.482454+00:00,"Will Bitcoin dip to $40,000 December 14-20?",BUY NO,0.745,13,13.0,0.0,True
 2026-12-16T03:35:44.380060+00:00,"Will Bitcoin dip to $42,000 December 14-20?",BUY NO,0.535,28,18.0,0.0,True
+2026-12-16T15:12:30.895463+00:00,Limoges: Sara Sorribes Tormo vs Elsa Jacquemot,SKIP,0.295,63,-7.0,7.0,True
+2026-12-16T15:16:05.067911+00:00,Warriors vs. Pacers,BUY YES,0.395,75,35.0,7.0,True
+2026-12-16T15:17:28.682586+00:00,Counter-Strike: Monte vs Infinite (BO3) - DraculaN Group H,SKIP,0.445,50.0,0.0,4.95,True
+2026-12-16T15:17:46.333912+00:00,Kings vs. Thunder,SKIP,0.845,8,-7.0,0.0,True
+2026-12-16T15:18:32.744232+00:00,Dota 2: Zero Tenacity vs Team Synapse (BO3) - Esports Pro Circuit  Playoffs,SKIP,0.6,50.0,0.0,0.0,True
