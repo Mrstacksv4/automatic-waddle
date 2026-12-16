@@ -130,3 +130,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-15T04:45:23.189863+00:00,M25 Lima: Stefano Chappuis vs Mariano David Cassan,SKIP,0.57,43,0.0,0.0,True
 2026-12-15T04:47:07.834499+00:00,Will FC Barcelona win on 2026-12-15?,SKIP,0.125,50.0,0.0,7.0,True
 2026-12-15T04:47:54.341482+00:00,"Will Bitcoin dip to $38,000 December 14-20?",SKIP,0.865,10,4.0,0.0,True
+2026-12-16T03:34:04.366880+00:00,W15 Singapore: Kai Ning Chanya Ng vs Vidhi Jani,SKIP,0.875,12.0,0.0,0.0,True
+2026-12-16T03:34:13.603497+00:00,"Will Bitcoin dip to $38,000 December 14-20?",SKIP,0.875,10,-2.0,0.0,True
+2026-12-16T03:35:00.709253+00:00,Will Northampton Town FC vs. Exeter City FC end in a draw?,SKIP,0.705,28,-1.0,0.0,True
+2026-12-16T03:35:15.482454+00:00,"Will Bitcoin dip to $40,000 December 14-20?",BUY NO,0.745,13,13.0,0.0,True
+2026-12-16T03:35:44.380060+00:00,"Will Bitcoin dip to $42,000 December 14-20?",BUY NO,0.535,28,18.0,0.0,True
