@@ -150,3 +150,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-17T05:01:40.593776+00:00,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be less than 400m?",SKIP,0.2785,50.0,0.0,7.0,True
 2026-12-17T05:02:16.815395+00:00,"Will the price of Bitcoin be above $46,000 on December 17?",SKIP,0.815,50.0,0.0,0.0,True
 2026-12-17T05:02:21.938956+00:00,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be at least 400m?",SKIP,0.7065,50.0,0.0,0.0,True
+2026-12-17T14:59:26.422542+00:00,Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe Finals Playoffs,SKIP,0.215,78,-1.0,7.0,True
+2026-12-17T15:03:28.986417+00:00,Counter-Strike: Envy vs Eternal Fire (BO3) - DraculaN Playoffs,SKIP,0.365,60.0,-4.0,7.0,True
+2026-12-17T15:04:14.641585+00:00,Counter-Strike: B8 vs Monte (BO3) - DraculaN Playoffs,SKIP,0.395,50.0,0.0,7.0,True
+2026-12-17T15:04:50.110210+00:00,49ers vs. Chargers: O/U 50.5,SKIP,0.475,50.0,0.0,2.38,True
+2026-12-17T15:05:32.295178+00:00,49ers vs. Chargers,SKIP,0.165,50.0,0.0,7.0,True
