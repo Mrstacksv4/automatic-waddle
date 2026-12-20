@@ -195,3 +195,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-19T22:52:42.244742+00:00,Spread: Bills (-10.5),SKIP,0.735,50.0,0.0,0.0,True
 2026-12-19T22:53:17.156400+00:00,Spread: Packers (-13.5),SKIP,0.485,50.0,0.0,1.46,True
 2026-12-19T22:53:22.700816+00:00,Spread: Miami (FL) (-7.5),SKIP,0.475,50.0,0.0,2.38,True
+2026-12-20T04:00:28.392888+00:00,Spread: Packers (-13.5),SKIP,0.495,50.0,0.0,0.5,True
+2026-12-20T04:01:03.648330+00:00,Spread: Packers (-14.5),SKIP,0.555,50.0,0.0,0.0,True
+2026-12-20T04:01:30.205040+00:00,Will Crystal Palace FC win on 2026-12-20?,SKIP,0.685,50.0,0.0,0.0,True
+2026-12-20T04:01:35.385257+00:00,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 360m and 400m?",SKIP,0.205,50.0,0.0,7.0,True
+2026-12-20T04:01:41.330437+00:00,Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs,SKIP,0.495,50.0,0.0,0.5,True
