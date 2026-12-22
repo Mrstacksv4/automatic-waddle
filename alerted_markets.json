@@ -42,5 +42,9 @@
   "nba-sas-tor-2026-12-16": {
     "last_yes_price": 0.395,
     "verdict": "BUY YES"
+  },
+  "cricbbl-sys-mre-2026-12-22": {
+    "last_yes_price": 0.245,
+    "verdict": "BUY YES"
   }
 }
