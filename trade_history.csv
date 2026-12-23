@@ -250,3 +250,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-23T00:13:17.920958+00:00,"Will Bitcoin dip to $42,000 December 21-27?",SKIP,0.865,50.0,0.0,0.0,True
 2026-12-23T00:13:22.928942+00:00,Spread: Warriors (-3.5),SKIP,0.665,50.0,0.0,0.0,True
 2026-12-23T00:13:27.790586+00:00,San Jose Sharks vs. Seattle Kraken,SKIP,0.475,50.0,0.0,2.38,True
+2026-12-23T11:19:38.174284+00:00,Boxing: Jake Paul vs. Cédric Doumbé,SKIP,0.305,70.0,1.0,7.0,True
+2026-12-23T11:23:54.172911+00:00,Counter-Strike: Fire Flux Esports vs NAVI Junior (BO5) - European Pro League Playoffs,SKIP,0.285,70,-1.0,7.0,True
+2026-12-23T11:25:03.851529+00:00,Counter-Strike: Fire Flux Esports vs NAVI Junior - Map 2 Winner,SKIP,0.525,50.0,0.0,0.0,True
+2026-12-23T11:27:27.290452+00:00,"Will Bitcoin dip to $42,000 December 21-27?",BUY YES,0.135,38,24.0,7.0,True
+2026-12-23T11:27:39.423919+00:00,Dota 2: Spirit Academy vs Legends Gaming (BO3) - CIS Battle Group Stage,SKIP,0.39,50.0,0.0,7.0,True
