@@ -270,3 +270,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-24T05:55:27.516507+00:00,M15 Monastir: OLUWASEUN PETER OGUNSAKIN vs Mahmoud chetouane,SKIP,0.875,50.0,0.0,0.0,True
 2026-12-24T05:55:32.568971+00:00,Will Coventry City FC win on 2026-12-27?,SKIP,0.805,50.0,0.0,0.0,True
 2026-12-24T05:55:37.519988+00:00,Spread: Bengals (-5.5),SKIP,0.41,50.0,0.0,7.0,True
+2026-12-24T15:30:04.280795+00:00,Boxing: Jake Paul vs. Cédric Doumbé,SKIP,0.285,50.0,0.0,7.0,True
+2026-12-24T15:32:19.069988+00:00,"Will the price of Bitcoin be above $50,000 on December 24?",BUY YES,0.2405,40,16.0,7.0,True
+2026-12-24T15:34:08.565328+00:00,Sri Lanka Tour of India T20s: India vs Sri Lanka,SKIP,0.295,78,8.0,7.0,True
+2026-12-24T15:34:21.781319+00:00,Dota 2: LEGION vs Yellow Submarine (BO3) - EPL Masters Playoffs,SKIP,0.435,56.5,0.5,7.0,True
+2026-12-24T15:35:00.912197+00:00,Counter-Strike: LUNTIKI vs Young27 - Map 2 Winner,BUY NO,0.17,54,29.0,7.0,True

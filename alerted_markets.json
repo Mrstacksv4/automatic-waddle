@@ -50,5 +50,13 @@
   "will-bitcoin-dip-to-42k-december-21-27-2026": {
     "last_yes_price": 0.135,
     "verdict": "BUY YES"
+  },
+  "bitcoin-above-50k-on-december-24-2026": {
+    "last_yes_price": 0.2405,
+    "verdict": "BUY YES"
+  },
+  "cs2-lun-young2-2026-12-24-game2": {
+    "last_yes_price": 0.83,
+    "verdict": "BUY NO"
   }
 }
