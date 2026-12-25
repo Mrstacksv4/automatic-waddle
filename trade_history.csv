@@ -280,3 +280,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-24T21:07:22.631344+00:00,Texans vs. Eagles: O/U 36.5,SKIP,0.535,50.0,0.0,0.0,True
 2026-12-24T21:07:27.532869+00:00,"Will Bitcoin reach $50,000 December 21-27?",SKIP,0.5,50.0,0.0,0.0,True
 2026-12-24T21:08:03.039076+00:00,Spread: Texans (-6.5),SKIP,0.505,50.0,0.0,0.0,True
+2026-12-25T04:59:32.397575+00:00,M15 Bali: Ryuki Matsuda vs M Rifqi Fitriadi,SKIP,0.31,50.0,0.0,7.0,True
+2026-12-25T05:00:07.236181+00:00,76ers vs. Lakers,SKIP,0.495,50.0,0.0,0.5,True
+2026-12-25T05:00:12.418081+00:00,Spurs vs. Knicks,SKIP,0.355,50.0,0.0,7.0,True
+2026-12-25T05:00:17.919697+00:00,"Will Bitcoin reach $50,000 December 21-27?",SKIP,0.255,50.0,0.0,7.0,True
+2026-12-25T05:00:26.024404+00:00,Nuggets vs. Warriors,SKIP,0.375,50.0,0.0,7.0,True
