@@ -295,3 +295,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-25T21:14:01.011577+00:00,Thunder vs. Timberwolves,SKIP,0.625,50.0,0.0,0.0,True
 2026-12-25T21:14:12.110636+00:00,Spread: Seahawks (-3.5),SKIP,0.485,50.0,0.0,1.46,True
 2026-12-25T21:14:38.521545+00:00,Nuggets vs. Warriors,SKIP,0.375,50.0,0.0,7.0,True
+2026-12-26T04:57:39.942298+00:00,US strike on Cuba by December 31?,SKIP,0.8125,50.0,0.0,0.0,True
+2026-12-26T04:57:44.730119+00:00,"Will Bitcoin reach $52,500 in December?",SKIP,0.675,50.0,0.0,0.0,True
+2026-12-26T04:58:52.995550+00:00,"Will Bitcoin reach $52,000 December 21-27?",SKIP,0.873,50.0,0.0,0.0,True
+2026-12-26T04:58:59.676066+00:00,"Will Bitcoin reach $55,000 in December?",SKIP,0.875,50.0,0.0,0.0,True
+2026-12-26T04:59:04.549372+00:00,"Will Bitcoin dip to $47,500 in December?",SKIP,0.325,50.0,0.0,7.0,True
