@@ -300,3 +300,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-26T04:58:52.995550+00:00,"Will Bitcoin reach $52,000 December 21-27?",SKIP,0.873,50.0,0.0,0.0,True
 2026-12-26T04:58:59.676066+00:00,"Will Bitcoin reach $55,000 in December?",SKIP,0.875,50.0,0.0,0.0,True
 2026-12-26T04:59:04.549372+00:00,"Will Bitcoin dip to $47,500 in December?",SKIP,0.325,50.0,0.0,7.0,True
+2026-12-26T14:47:58.827030+00:00,US strike on Cuba by December 31?,BUY NO,0.8035,5,15.0,0.0,True
+2026-12-26T14:52:26.484610+00:00,Will Liverpool FC win on 2026-12-26?,SKIP,0.345,68.0,2.0,7.0,True
+2026-12-26T14:54:06.966892+00:00,Will Hull City AFC win on 2026-12-26?,SKIP,0.855,50.0,0.0,0.0,True
+2026-12-26T14:54:41.603681+00:00,Bengals vs. Colts,SKIP,0.205,50.0,0.0,7.0,True
+2026-12-26T14:56:19.850683+00:00,"Will Bitcoin reach $52,500 in December?",BUY YES,0.375,58,20.0,7.0,True
