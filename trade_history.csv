@@ -320,3 +320,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-27T04:46:41.321266+00:00,Thunder vs. Rockets,SKIP,0.875,50.0,0.0,0.0,True
 2026-12-27T04:46:45.907010+00:00,"Will ""Avengers: Doomsday"" gross at least $120M on its 2nd weekend?",SKIP,0.81,50.0,0.0,0.0,True
 2026-12-27T04:46:50.775000+00:00,Will the average Ornn H200 rental price in December 2026 be above $5.50?,SKIP,0.8015,50.0,0.0,0.0,True
+2026-12-27T15:12:53.432171+00:00,Patriots vs. Jets,BUY YES,0.445,65,20.0,7.0,True
+2026-12-27T15:16:11.223140+00:00,Will Manchester United FC win on 2026-12-27?,SKIP,0.535,56,9.0,2.69,True
+2026-12-27T15:16:56.817557+00:00,49ers vs. Chiefs: O/U 46.5,SKIP,0.465,50.0,0.0,3.27,True
+2026-12-27T15:18:01.631948+00:00,49ers vs. Chiefs: O/U 48.5,SKIP,0.535,50.0,0.0,0.0,True
+2026-12-27T15:18:06.674831+00:00,Dota 2: Yellow Submarine vs RISE - Game 2 Winner,SKIP,0.2245,50.0,0.0,7.0,True
