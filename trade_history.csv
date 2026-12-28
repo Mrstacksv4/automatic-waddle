@@ -335,3 +335,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-28T05:12:50.110496+00:00,"Will Bitcoin reach $52,500 in December?",SKIP,0.835,50.0,0.0,0.0,True
 2026-12-28T05:12:54.470783+00:00,Will Frank Ocean release a new song in 2026?,SKIP,0.86,50.0,0.0,0.0,True
 2026-12-28T05:12:58.801419+00:00,Will FC Barcelona win on 2027-01-02?,SKIP,0.165,50.0,0.0,7.0,True
+2026-12-28T18:45:48.196348+00:00,Spread: Lions (-6.5),SKIP,0.465,52,-2.0,5.14,True
+2026-12-28T18:49:11.217190+00:00,Dota 2: Yellow Submarine vs Zero Tenacity - Game 1 Winner,SKIP,0.145,84,-1.0,7.0,True
+2026-12-28T18:51:49.546479+00:00,Pelicans vs. Raptors,SKIP,0.605,50.0,0.0,0.0,True
+2026-12-28T18:52:24.799686+00:00,"Will Bitcoin dip to $47,500 in December?",SKIP,0.315,50.0,0.0,7.0,True
+2026-12-28T18:53:03.093776+00:00,Will Frank Ocean release a new song in 2026?,SKIP,0.435,50.0,0.0,5.75,True
