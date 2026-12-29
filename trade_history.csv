@@ -350,3 +350,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-29T12:12:25.487866+00:00,Will Frank Ocean release a new song in 2026?,SKIP,0.815,18,0.0,0.0,True
 2026-12-29T12:12:36.324033+00:00,Will OpenAI have the best AI model at the end of December 2026?,SKIP,0.1585,82,-2.0,7.0,True
 2026-12-29T12:13:42.673469+00:00,Anyang vs. LG Sakers,SKIP,0.26,50.0,0.0,7.0,True
+2026-12-29T22:03:36.030705+00:00,Will OpenAI have the best AI model at the end of December 2026?,SKIP,0.133,50.0,0.0,7.0,True
+2026-12-29T22:03:44.122416+00:00,76ers vs. Kings,SKIP,0.245,50.0,0.0,7.0,True
+2026-12-29T22:04:19.081317+00:00,Rockets vs. Lakers,SKIP,0.465,50.0,0.0,3.27,True
+2026-12-29T22:04:26.561983+00:00,Spread: 76ers (-9.5),SKIP,0.535,50,3.0,0.0,True
+2026-12-29T22:04:31.740947+00:00,"Will Bitcoin dip to $47,500 in December?",SKIP,0.265,50.0,0.0,7.0,True
