@@ -66,5 +66,9 @@
   "nfl-ne-nyj-2026-12-27": {
     "last_yes_price": 0.445,
     "verdict": "BUY YES"
+  },
+  "epl-ful-ars-2026-12-30-ars": {
+    "last_yes_price": 0.635,
+    "verdict": "BUY NO"
   }
 }

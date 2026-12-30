@@ -360,3 +360,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-30T05:27:32.253408+00:00,Will 4 Jensen Huang affairs be reported by December 31?,SKIP,0.25,50.0,0.0,7.0,True
 2026-12-30T05:28:24.225674+00:00,W35 Pune: Parthsarthi Arun Mundhe vs Franziska Sziedat,SKIP,0.585,50.0,0.0,0.0,True
 2026-12-30T05:28:28.764644+00:00,"Will the price of Bitcoin be above $48,000 on December 30?",SKIP,0.265,50.0,0.0,7.0,True
+2026-12-30T16:00:27.512850+00:00,Aston Villa FC vs. Liverpool FC: O/U 3.5,SKIP,0.525,46,-1.0,0.0,True
+2026-12-30T16:03:17.792829+00:00,Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs,SKIP,0.435,54,-2.0,7.0,True
+2026-12-30T16:06:17.686040+00:00,76ers vs. Suns,SKIP,0.575,40,-2.0,0.0,True
+2026-12-30T16:06:26.639053+00:00,Will OpenAI have the best AI model at the end of December 2026?,SKIP,0.1775,50.0,0.0,7.0,True
+2026-12-30T16:08:02.729317+00:00,Will Arsenal FC win on 2026-12-30?,BUY NO,0.365,50,14.0,7.0,True
