@@ -370,3 +370,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-30T21:55:51.362122+00:00,Miami (FL) vs. Utah,SKIP,0.505,50.0,0.0,0.0,True
 2026-12-30T21:56:07.150698+00:00,Spread: Rockets (-7.5),SKIP,0.615,41.0,2.0,0.0,True
 2026-12-30T21:56:11.652035+00:00,Seattle Kraken vs. Vancouver Canucks,SKIP,0.475,50.0,0.0,2.38,True
+2026-12-31T05:26:58.796961+00:00,"Israel x Iran ceasefire continues through January 5, 2027?",SKIP,0.27,50.0,0.0,7.0,True
+2026-12-31T05:27:33.220341+00:00,Will 4 Jensen Huang affairs be reported by December 31?,SKIP,0.27,50.0,0.0,7.0,True
+2026-12-31T05:27:39.071843+00:00,"Will Bitcoin reach $52,000 December 28-January 3?",SKIP,0.215,50.0,0.0,7.0,True
+2026-12-31T05:27:43.874595+00:00,"Will the price of Bitcoin be above $50,000 on December 31?",SKIP,0.17,50.0,0.0,7.0,True
+2026-12-31T05:27:48.641042+00:00,"Israel x Iran ceasefire continues through January 3, 2027?",SKIP,0.24,50.0,0.0,7.0,True
