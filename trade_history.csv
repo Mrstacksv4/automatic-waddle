@@ -375,3 +375,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-31T05:27:39.071843+00:00,"Will Bitcoin reach $52,000 December 28-January 3?",SKIP,0.215,50.0,0.0,7.0,True
 2026-12-31T05:27:43.874595+00:00,"Will the price of Bitcoin be above $50,000 on December 31?",SKIP,0.17,50.0,0.0,7.0,True
 2026-12-31T05:27:48.641042+00:00,"Israel x Iran ceasefire continues through January 3, 2027?",SKIP,0.24,50.0,0.0,7.0,True
+2026-12-31T16:05:39.562663+00:00,Will 4 Jensen Huang affairs be reported by December 31?,BUY YES,0.66,82,16.0,7.0,True
+2026-12-31T16:05:57.717819+00:00,"Israel x Iran ceasefire continues through January 2, 2027?",SKIP,0.235,72,5.0,7.0,True
+2026-12-31T16:06:14.261213+00:00,"Israel x Iran ceasefire continues through January 1, 2027?",SKIP,0.125,94,6.0,7.0,True
+2026-12-31T16:06:45.324251+00:00,Spurs vs. Hornets,SKIP,0.225,76.5,-1.5,7.0,True
+2026-12-31T16:07:01.753706+00:00,"Israel x Iran ceasefire continues through January 3, 2027?",SKIP,0.275,65,7.0,7.0,True
