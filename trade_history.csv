@@ -385,3 +385,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2027-01-01T01:22:09.070112+00:00,"Israel x Iran ceasefire continues through January 4, 2027?",SKIP,0.27,50.0,0.0,7.0,True
 2027-01-01T01:23:47.278996+00:00,"Israel x Iran ceasefire continues through January 5, 2027?",SKIP,0.285,50.0,0.0,7.0,True
 2027-01-01T01:23:52.204443+00:00,"Brisbane International, Qualification: Jodie Burrage vs Kayla Day",SKIP,0.565,50.0,0.0,0.0,True
+2027-01-01T12:21:59.716080+00:00,"Israel x Iran ceasefire continues through January 2, 2027?",SKIP,0.175,84,2.0,7.0,True
+2027-01-01T12:25:30.615440+00:00,"Israel x Iran ceasefire continues through January 3, 2027?",SKIP,0.215,75.0,-4.0,7.0,True
+2027-01-01T12:28:38.256892+00:00,"US x Iran effective ceasefire continues through January 2, 2027?",SKIP,0.165,50.0,0.0,7.0,True
+2027-01-01T12:28:42.596228+00:00,"Israel x Iran ceasefire continues through January 4, 2027?",SKIP,0.23,50.0,0.0,7.0,True
+2027-01-01T12:28:58.657415+00:00,"Will the price of Bitcoin be above $50,000 on January 1?",SKIP,0.835,50.0,0.0,0.0,True
