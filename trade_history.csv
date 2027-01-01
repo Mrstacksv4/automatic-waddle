@@ -380,3 +380,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2026-12-31T16:06:14.261213+00:00,"Israel x Iran ceasefire continues through January 1, 2027?",SKIP,0.125,94,6.0,7.0,True
 2026-12-31T16:06:45.324251+00:00,Spurs vs. Hornets,SKIP,0.225,76.5,-1.5,7.0,True
 2026-12-31T16:07:01.753706+00:00,"Israel x Iran ceasefire continues through January 3, 2027?",SKIP,0.275,65,7.0,7.0,True
+2027-01-01T01:15:34.710672+00:00,"Israel x Iran ceasefire continues through January 2, 2027?",SKIP,0.185,82,1.0,7.0,True
+2027-01-01T01:20:26.016610+00:00,"Israel x Iran ceasefire continues through January 3, 2027?",SKIP,0.245,74,-2.0,7.0,True
+2027-01-01T01:22:09.070112+00:00,"Israel x Iran ceasefire continues through January 4, 2027?",SKIP,0.27,50.0,0.0,7.0,True
+2027-01-01T01:23:47.278996+00:00,"Israel x Iran ceasefire continues through January 5, 2027?",SKIP,0.285,50.0,0.0,7.0,True
+2027-01-01T01:23:52.204443+00:00,"Brisbane International, Qualification: Jodie Burrage vs Kayla Day",SKIP,0.565,50.0,0.0,0.0,True
