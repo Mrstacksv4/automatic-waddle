@@ -400,3 +400,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2027-01-02T05:18:59.960151+00:00,Texas vs. Wake Forest,SKIP,0.385,50.0,0.0,7.0,True
 2027-01-02T05:19:04.797273+00:00,"Will Bitcoin dip to $44,000 December 28-January 3?",SKIP,0.81,50.0,0.0,0.0,True
 2027-01-02T05:19:09.455130+00:00,"Will the price of Bitcoin be above $48,000 on January 2?",SKIP,0.855,50.0,0.0,0.0,True
+2027-01-02T15:14:20.513637+00:00,"ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",SKIP,0.805,26,6.0,0.0,True
+2027-01-02T15:14:27.709154+00:00,Will FC Barcelona win on 2027-01-02?,SKIP,0.175,83,1.0,7.0,True
+2027-01-02T15:14:49.426800+00:00,"Will Bitcoin dip to $46,000 December 28-January 3?",BUY YES,0.705,84,14.0,7.0,True
+2027-01-02T15:15:01.619391+00:00,"Will Bitcoin dip to $44,000 December 28-January 3?",SKIP,0.807,20,1.0,0.0,True
+2027-01-02T15:15:11.930335+00:00,"Will the price of Ethereum be above $1,500 on January 2?",BUY YES,0.4955,64,14.0,7.0,True
