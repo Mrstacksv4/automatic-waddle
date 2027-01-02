@@ -395,3 +395,8 @@ Date,Market,Verdict,Entry Price,AI Prob,Edge,Bet Size,Dry Run
 2027-01-01T22:02:45.064308+00:00,"US x Iran effective ceasefire continues through January 2, 2027?",SKIP,0.615,50.0,0.0,0.0,True
 2027-01-01T22:03:19.760436+00:00,"Israel x Iran ceasefire continues through January 4, 2027?",SKIP,0.61,50.0,0.0,0.0,True
 2027-01-01T22:03:24.844862+00:00,76ers vs. Bucks,SKIP,0.175,50.0,0.0,7.0,True
+2027-01-02T05:17:49.912582+00:00,"Brisbane International, Qualification: Rebecca Sramkova vs Lucia Bronzetti",SKIP,0.6625,50.0,0.0,0.0,True
+2027-01-02T05:18:54.288459+00:00,"Will the price of Bitcoin be above $46,000 on January 2?",SKIP,0.189,50.0,0.0,7.0,True
+2027-01-02T05:18:59.960151+00:00,Texas vs. Wake Forest,SKIP,0.385,50.0,0.0,7.0,True
+2027-01-02T05:19:04.797273+00:00,"Will Bitcoin dip to $44,000 December 28-January 3?",SKIP,0.81,50.0,0.0,0.0,True
+2027-01-02T05:19:09.455130+00:00,"Will the price of Bitcoin be above $48,000 on January 2?",SKIP,0.855,50.0,0.0,0.0,True
